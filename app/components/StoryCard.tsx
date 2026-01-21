@@ -1,6 +1,7 @@
 import { Card, CardTitle } from '@/components/ui/card'
 import { Eye, Heart } from 'lucide-react';
 import { formatNumber } from '@/lib/utils';
+import Image from 'next/image';
 interface StoryCardProps {
     title: string;
     views: number;
@@ -12,7 +13,7 @@ const StoryCard = ({ title, views, likes, image }: StoryCardProps) => {
         <div className=''>
             <Card className=''>
                 <div>
-                    <img src={image} alt="Story" />
+                    <Image src={image} alt="Story" width={300} height={400} className="object-cover" />
                 </div>
                 <CardTitle className='px-4'>
                     {title}
